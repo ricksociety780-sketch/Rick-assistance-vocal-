@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Rick</string>
+    <string name="desc">Permet à Rick d’ouvrir des applications, de toucher des boutons, de taper du texte et de lire l’écran sur ordre vocal.</string>
+</resources>
